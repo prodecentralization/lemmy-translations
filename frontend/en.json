@@ -44,6 +44,7 @@
   "create_a_community": "Create a community",
   "select_a_community": "Select a community",
   "create_community": "Create community",
+  "manage_communities": "Manage communities",
   "remove_community": "Remove community",
   "restore_community": "Restore community",
   "add_community": "Add a community",
@@ -881,6 +882,7 @@
   "multi_communities": "Multi-communities",
   "create_multi_community": "Create multi-community",
   "multi_community_desc": "Multi-communities (\"multis\") are collections of communities used to group similar topics.",
+  "manage_multi_communities": "Manage multi-communities",
   "liked": "Liked",
   "none": "None",
   "back_to_first_page": "First page",
@@ -1063,6 +1065,5 @@
   "resend_verification_email_help": "Enter the email address you used to register. Check your spam folder before requesting another email.",
   "resend_verification_email_requested": "If this address belongs to an account awaiting verification and the sending limit allows it, we will send a verification email. Check your inbox and spam folder.",
   "resend_verification_email_failed": "Your request could not be completed. Check your connection and try again.",
-  "rate_limit_resend_verification_email": "Verification emails per IP",
-  "rate_limit_resend_verification_email_per_account": "Verification emails per account"
+  "rate_limit_resend_verification_email": "Verification emails per IP"
 }
