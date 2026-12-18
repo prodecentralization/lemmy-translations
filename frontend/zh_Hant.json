@@ -617,7 +617,6 @@
     "show_hidden_posts": "顯示隱藏貼文",
     "publish_in_time": "發布於 {{time}}",
     "scheduled_publish_time": "預定發布時間",
-    "post_title_only": "僅貼文標題",
     "donation_dialog_title": "支援 Lemmy 開發",
     "donation_dialog_button_donate": "捐款",
     "donation_dialog_button_hide": "隱藏",
@@ -756,7 +755,7 @@
     "notification_mode_all_posts_and_comments": "所有貼文與留言",
     "notification_mode_all_posts": "所有貼文",
     "notification_mode_all_comments": "所有留言",
-    "notification_mode_replies_and_mentions": "回覆與提及（預設）",
+    "notification_mode_replies_and_mentions": "回覆與提及",
     "notification_mode_mute": "靜音",
     "notifications_updated": "通知已更新",
     "unknown_language": "未知的語言",
@@ -860,7 +859,6 @@
     "add_community": "新增社群",
     "community_added": "社群已新增",
     "create_multi_community": "建立多重社群",
-    "post_url_only": "只貼網址",
     "active_plugins": "啟用中的外掛",
     "estimated_approval_time": "預估核准時間：{{time}}",
     "left_mod_team": "你已離開版主團隊",
@@ -1034,5 +1032,12 @@
     "resend_verification_email_requested": "若此地址屬於待驗證帳號，且未超過發送限制，我們將寄送一封驗證郵件。請檢查您的收件匣與垃圾郵件資料夾。",
     "resend_verification_email_failed": "無法完成您的請求。請檢查網路連線並再試一次。",
     "rate_limit_resend_verification_email": "每個 IP 的驗證郵件",
-    "rate_limit_resend_verification_email_per_account": "每個帳號的驗證郵件"
+    "manage_communities": "管理社群",
+    "manage_multi_communities": "管理多重社群",
+    "post_score": "貼文得分",
+    "comment_score": "留言得分",
+    "clear_selection": "清除選擇",
+    "remote_object": "遠端物件",
+    "title_only": "Title only",
+    "url_only": "URL only"
 }
